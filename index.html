@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaishali Agrawal resume</title>
+<meta name="claude:search" content="A short personal portfolio resume for a financial analyst, with a large bold name, a swinging flippable employee ID badge with a photo, LinkedIn and email links, numbered sections for about, experience, skills and education, and expandable job details. Warm off-white page with black bands and an amber accent, in the style of a modern personal website or online CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f6f2;--ink:#121212;--mute:#5f5d58;--line:#e2dfd7;--dark:#111111;--amb:#e8a33d;--card:#ffffff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;margin:0;line-height:1.05}
+em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--amb);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(56px,8vw,110px)}
+/* top bar */
+.top{position:sticky;top:0;z-index:9;background:rgba(247,246,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid transparent}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.mono{width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:700 15px "Inter Tight",sans-serif;text-decoration:none;flex:none}
+.top nav{display:flex;gap:4px;overflow-x:auto}
+.top nav a{flex:none;text-decoration:none;font-size:14px;font-weight:500;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.top nav a:hover{background:#ebe8e0}
+/* hero */
+.hero{padding-block:clamp(40px,7vw,90px) clamp(48px,7vw,90px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.big{font:800 clamp(64px,13vw,168px)/.86 "Inter Tight",sans-serif;letter-spacing:-.045em;margin:0 0 24px}
+.big span{display:block}
+.big span:last-child{color:#cfcbc1}
+.kick{font:500 13px "JetBrains Mono",monospace;letter-spacing:.12em;color:var(--mute);margin:0 0 12px}
+.hero h2{font-size:clamp(30px,4vw,46px);font-weight:700;letter-spacing:-.02em;margin-bottom:16px}
+.hero p.intro{font-size:18px;color:var(--mute);max-width:52ch;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+.btn.fill{background:var(--ink);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+#msg{font-size:14px;color:var(--mute);min-height:1.4em;margin-top:10px}
+/* badge */
+.badge-wrap{display:flex;flex-direction:column;align-items:center}
+.strap{width:22px;height:90px;background:linear-gradient(90deg,#1b1b1b,#3a3a3a,#1b1b1b);border-radius:2px}
+.clip{width:56px;height:24px;margin-top:-4px;border-radius:6px;background:linear-gradient(#d9d6cf,#a9a59c);box-shadow:inset 0 -3px 0 rgba(0,0,0,.15)}
+.swing{display:flex;flex-direction:column;align-items:center;width:min(100%,330px);transform-origin:50% 0;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline:none;will-change:transform}
+.swing:active{cursor:grabbing}
+.swing:focus-visible .face{outline:2px solid var(--amb);outline-offset:4px}
+.badge{position:relative;width:100%;margin-top:-6px;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.4,.5,1)}
+.badge.flipped{transform:rotateY(180deg)}
+.face{background:var(--dark);color:#fff;border-radius:22px;padding:26px 24px 22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.back{position:absolute;inset:0;transform:rotateY(180deg);display:flex;flex-direction:column}
+.back .foot{margin-top:auto}
+.stripe{height:42px;margin:20px -24px 18px;background:linear-gradient(90deg,var(--amb),#c47a12)}
+.bars{height:34px;margin-top:16px;background:repeating-linear-gradient(90deg,#fff 0 2px,transparent 2px 5px,#fff 5px 6px,transparent 6px 10px,#fff 10px 13px,transparent 13px 15px);opacity:.8;border-radius:2px}
+.badge img{-webkit-user-drag:none;pointer-events:none}
+.hint{font:500 12px "JetBrains Mono",monospace;letter-spacing:.14em;color:var(--mute);margin:26px 0 0;text-align:center}
+.badge .row1{display:flex;justify-content:space-between;align-items:center;font:500 12px "JetBrains Mono",monospace;letter-spacing:.14em;color:#bdbab3}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--amb);display:inline-block;flex:none}
+.photo{display:block;width:108px;height:144px;object-fit:cover;object-position:50% 30%;border-radius:14px;margin:22px 0 16px;border:3px solid #2b2b2b;background:#222}
+.btn svg{width:18px;height:18px;flex:none}
+.badge h3{font-size:26px;font-weight:700}
+.badge .pos{color:#bdbab3;margin:4px 0 18px}
+.badge dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 16px;margin:0;font-size:14px;border-top:1px solid #2b2b2b;padding-top:16px}
+.badge dt{color:#8f8c86}.badge dd{margin:0;text-align:right}
+.badge .foot{margin-top:18px;font:500 11px "JetBrains Mono",monospace;letter-spacing:.1em;color:#77746e;text-align:center}
+/* section label */
+.lab{display:flex;align-items:center;gap:14px;font:500 13px "JetBrains Mono",monospace;letter-spacing:.14em;color:var(--mute);margin-bottom:26px}
+.lab i{width:60px;height:1px;background:currentColor;opacity:.4}
+.sec-h{font-size:clamp(34px,5vw,58px);font-weight:700;letter-spacing:-.03em;margin-bottom:18px;max-width:18ch}
+.sec-p{font-size:18px;color:var(--mute);max-width:60ch;margin:0 0 40px}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about p{font-size:19px;margin:0 0 16px;max-width:58ch}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.facts div{padding:16px 0;border-bottom:1px solid var(--line)}
+.facts div:nth-child(odd){padding-right:16px}
+.facts small{display:block;font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;color:var(--mute);margin-bottom:4px}
+.facts b{font-weight:600}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.nums b{display:block;font:800 clamp(36px,5vw,54px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em}
+.nums span{font-size:14px;color:var(--mute)}
+/* experience (dark) */
+.dark{background:var(--dark);color:#f2f0ea}
+.dark .lab,.dark .sec-p{color:#a8a59e}
+.job{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:clamp(14px,4vw,56px);padding:30px 0;border-top:1px solid #2a2a2a}
+.when{font:500 13px "JetBrains Mono",monospace;letter-spacing:.06em;color:#a8a59e}
+.now{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:12px;color:var(--amb);border:1px solid #3a3226;padding:4px 10px;border-radius:999px}
+.job h3{font-size:clamp(22px,2.6vw,28px);font-weight:700;letter-spacing:-.01em}
+.co{color:#a8a59e;margin:4px 0 12px}
+.job ul{margin:0;padding-left:18px;max-width:72ch}
+.job li{margin-bottom:6px;color:#dedbd3}
+.job li::marker{color:var(--amb)}
+details summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--amb);font-weight:600;font-size:15px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-size:18px}
+details[open] summary::after{content:"–"}
+details[open] summary .m{display:none}
+details:not([open]) summary .l{display:none}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tags span{font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid #333;color:#cfccc4}
+/* skills */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.card h3{font-size:20px;font-weight:700;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;padding:6px 12px;border-radius:999px;background:#f1efe9}
+/* education */
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.edu .card b{display:block;font:800 34px/1 "Inter Tight",sans-serif;letter-spacing:-.02em;margin-bottom:14px}
+.edu .card h3{font-size:19px;margin-bottom:6px;display:block}
+.edu .card p{margin:0;color:var(--mute)}
+/* footer */
+footer .wrap{display:grid;gap:24px}
+footer h2{font-size:clamp(40px,7vw,88px);font-weight:800;letter-spacing:-.04em}
+.ct{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:17px;color:#cfccc4}
+.ct a{color:#fff;text-decoration:none;border-bottom:1px solid #555}
+.dark .btn{border-color:#fff;color:#fff}.dark .btn.fill{background:#fff;color:#111}
+.fine{font-size:13px;color:#77746e;border-top:1px solid #2a2a2a;padding-top:18px;margin-top:20px}
+@media(max-width:860px){.hero .wrap,.about{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr);gap:6px}.top nav a{padding:10px 10px}}
+@media(max-width:520px){.top nav{display:none}.nums{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.badge{transition:none}.btn:hover{transform:none}}
+@media print{.top,.btns,#msg,.hint{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="mono" href="#top" aria-label="Back to top">VA</a>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <p class="big" aria-hidden="true"><span>VAISHALI</span><span>AGRAWAL</span></p>
+    <p class="kick">FINANCIAL ANALYST / REPORTING AND AR ANALYTICS</p>
+    <h1 class="hero-h" style="font-size:clamp(30px,4vw,46px);font-weight:700;letter-spacing:-.02em;margin-bottom:16px">Numbers into <em>decisions.</em></h1>
+    <p class="intro">5+ years turning billing, receivables and royalty data into KPIs, Tableau dashboards and insights leaders act on. Currently an Analyst at Rightsline, supporting Disney Music Group.</p>
+    <div class="btns">
+      <a class="btn fill" href="mailto:agrawalvaishali571@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/vaishali-a-505481146" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn</a>
+      <button class="btn" id="copy" type="button">Copy email</button>
+    </div>
+    <div id="msg" aria-live="polite"></div>
+  </div>
+
+  <div class="badge-wrap">
+   <div class="swing" id="swing" role="button" tabindex="0" aria-label="ID badge. Press Enter to flip it over.">
+    <div class="strap"></div><div class="clip"></div>
+    <div class="badge" id="badge">
+     <div class="face front">
+      <div class="row1"><span>FINANCE · ANALYTICS</span><span class="dot"></span></div>
+      <img class="photo" src="photo.jpg" alt="Photo of Vaishali Agrawal" width="108" height="144">
+      <h3>Vaishali Agrawal</h3>
+      <p class="pos">Financial Analyst</p>
+      <dl>
+        <dt>Based in</dt><dd>Noida, India</dd>
+        <dt>Current</dt><dd>Rightsline</dd>
+        <dt>Focus</dt><dd>AR, KPIs, royalties</dd>
+        <dt>Core tools</dt><dd>Tableau · Oracle · SQL</dd>
+        <dt>In finance since</dt><dd>2021</dd>
+      </dl>
+      <p class="foot">AGRAWALVAISHALI571@GMAIL.COM</p>
+     </div>
+     <div class="face back">
+      <div class="row1"><span>ACCESS CARD</span><span class="dot"></span></div>
+      <div class="stripe"></div>
+      <h3>Finance &amp; Analytics</h3>
+      <p class="pos">Clearance for numbers that matter</p>
+      <dl>
+        <dt>Reporting</dt><dd>Tableau dashboards</dd>
+        <dt>Receivables</dt><dd>AR aging, collections</dd>
+        <dt>Billing</dt><dd>Multi-currency royalties</dd>
+        <dt>ERP</dt><dd>Oracle · SAP · QuickBooks</dd>
+        <dt>Education</dt><dd>MBA · CA IPCC Gr. 2</dd>
+      </dl>
+      <div class="bars" aria-hidden="true"></div>
+      <p class="foot">IF FOUND, RETURN TO<br>AGRAWALVAISHALI571@GMAIL.COM</p>
+     </div>
+    </div>
+   </div>
+   <p class="hint">TAP TO FLIP · DRAG TO SWING</p>
+  </div>
+</div></section>
+
+<section class="band" id="about" style="padding-top:0"><div class="wrap">
+  <div class="lab"><span class="dot"></span>01<i></i>ABOUT</div>
+  <div class="about">
+    <div>
+      <h2 class="sec-h">Hi, I'm Vaishali.</h2>
+      <p>I'm a results-oriented financial analyst who works where finance meets data: financial reporting, KPI tracking, account reconciliation and cross-functional collaboration across global licensees and clients.</p>
+      <p style="color:var(--mute)">I've worked with Oracle, SAP, QuickBooks, Tableau and SQL, and I'm now looking to bring this analytical expertise to a Paid Media Analytics role, optimising targeting strategies and driving customer acquisition growth.</p>
+      <div class="nums">
+        <div><b>5+</b><span>years in finance and analytics</span></div>
+        <div><b>5</b><span>companies</span></div>
+        <div><b>160+</b><span>consultants' payroll and invoicing managed</span></div>
+      </div>
+    </div>
+    <div class="facts">
+      <div><small>BASED IN</small><b>Noida, Uttar Pradesh</b></div>
+      <div><small>CURRENT</small><b>Analyst, Rightsline</b></div>
+      <div><small>CLIENT</small><b>Disney Music Group</b></div>
+      <div><small>FOCUS</small><b>AR analytics and KPIs</b></div>
+      <div><small>EDUCATION</small><b>MBA, CGPA 8.42</b></div>
+      <div><small>CA</small><b>IPCC Group 2 completed</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band dark" id="experience"><div class="wrap">
+  <div class="lab"><span class="dot"></span>02<i></i>EXPERIENCE</div>
+  <h2 class="sec-h">Six years, one <em>thread.</em></h2>
+  <p class="sec-p">Making financial data accurate, visible and useful, from payroll and billing to royalty analytics.</p>
+  <div id="jobs"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+  <div class="lab"><span class="dot"></span>03<i></i>SKILLS</div>
+  <h2 class="sec-h">The <em>toolkit.</em></h2>
+  <p class="sec-p">Core competencies and the systems I use every day.</p>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band" id="education" style="padding-top:0"><div class="wrap">
+  <div class="lab"><span class="dot"></span>04<i></i>EDUCATION</div>
+  <div class="edu">
+    <div class="card"><b>8.42<span style="font-size:18px;color:var(--mute)"> / 10</span></b><h3>MBA</h3><p>Galgotias University</p></div>
+    <div class="card"><b>2016–19</b><h3>Bachelor of Commerce</h3><p>DAVV University, Indore · 62%</p></div>
+    <div class="card"><b>Completed</b><h3>Chartered Accountancy – IPCC Group 2</h3><p>Institute of Chartered Accountants of India</p></div>
+  </div>
+</div></section>
+
+<footer class="band dark" id="contact"><div class="wrap">
+  <div class="lab"><span class="dot"></span>05<i></i>CONTACT</div>
+  <h2>Let's <em>talk.</em></h2>
+  <div class="ct">
+    <a href="mailto:agrawalvaishali571@gmail.com">agrawalvaishali571@gmail.com</a>
+    <a href="tel:+917582961779">+91 75829 61779</a>
+    <a href="https://www.linkedin.com/in/vaishali-a-505481146" target="_blank" rel="noopener">LinkedIn: vaishali-a-505481146</a>
+    <span>Noida, Uttar Pradesh, India</span>
+  </div>
+  <p class="fine">Vaishali Agrawal · Financial Analyst</p>
+</div></footer>
+
+<script>
+{
+const jobs=[
+ {t:'Analyst',co:'Rightsline · for Disney Music Group',d:'2025 – PRESENT',now:1,tags:['Alliant','SQL','Tableau','Oracle','HighRadius'],
+  top:['Work with Alliant (royalty management platform) and SQL for Disney Music Group.',
+  'Build and maintain AR aging reports and Tableau dashboards that give leadership forward-looking insight into financial performance.',
+  'Define and track KPIs for accounts receivable and cash collection, driving measurable improvements in collection rates.'],
+  more:['Conduct financial analysis and reporting to identify market trends, risks and opportunities for global licensees.',
+  'Manage end-to-end royalty invoicing and billing across multiple regions and currencies, ensuring timely revenue recognition.',
+  'Use Oracle and HighRadius to match and apply payments, monitor cash flow and protect financial data integrity.',
+  'Resolve billing disputes with global agents and licensees and negotiate favourable terms on multi-currency transactions.',
+  'Clean up aging uncollectible AR accounts, improving portfolio health and reporting accuracy.',
+  'Manage contract terms in relevant systems, cross-verifying deal terms and obtaining supporting documentation.']},
+ {t:'Analyst',co:'Naviga Global Private Ltd.',d:'08/2023 – 2025',tags:['Tableau','Oracle','HighRadius'],
+  top:['Developed Tableau dashboards and AR aging reports giving leadership clear visibility into financial performance.',
+  'Handled the full royalty billing cycle across regions and currencies, with accurate and timely revenue recognition.'],
+  more:['Analysed financial data and reported on market trends and risks for global licensees.',
+  'Processed payment matching and application in Oracle and HighRadius while monitoring cash flow and data accuracy.',
+  'Established and monitored KPIs for receivables and cash collection, contributing to improved collection rates.',
+  'Settled billing disputes with global agents and licensees, agreed terms and managed multi-currency transactions.',
+  'Reviewed and cleared aged uncollectible AR balances, strengthening portfolio health.',
+  'Maintained contract terms in internal systems and collected supporting documents from licensees.']},
+ {t:'Senior Executive – Finance',co:'Rohlig India Private Ltd.',d:'04/2023 – 07/2023',tags:['SAP','MS Excel'],
+  top:['Used SAP for full-cycle accounting: ledger maintenance, AR/AP reconciliation and payment matching.',
+  'Analysed cash inflows and outflows to support cash flow management and find operational improvements.'],
+  more:['Generated monthly outstanding statements and AR aging reports; followed up on overdue balances.',
+  'Ran credit checks on new customers and controlled vendor payments to reduce financial risk.',
+  'Used advanced Excel (VLOOKUP, Pivot Tables) for data analysis and financial reporting.',
+  'Worked with operations on timely, accurate billing and WIP/accrual management.']},
+ {t:'Financial Analyst',co:'Mindlance Inc.',d:'07/2021 – 03/2023',tags:['QuickBooks ERP','Dynamics 365','Fieldglass','Beeline'],
+  top:['Processed high-value client billing in QuickBooks ERP and Microsoft Dynamics 365.',
+  'Reconciled accounts with clients including Capital One, Takeda, PG&E, Boeing and DTCC.'],
+  more:['Prepared weekly AR aging and daily audit reports to support collections strategy.',
+  'Ran billing on vendor management portals including Fieldglass, Beeline and PeopleNet.',
+  'Supported financial planning through revenue forecasting and expense tracking.',
+  'Negotiated billing disputes and resolved outstanding issues with clients.']},
+ {t:'Account Executive',co:'Enterprise Solutions Inc.',d:'01/2021 – 07/2021',tags:['Coupa','Fieldglass','IQNavigator'],
+  top:['Managed US payroll, timesheets and invoicing for 160+ active consultants across 5–10 client accounts.'],
+  more:['Handled payroll and timesheet queries via Coupa, Fieldglass, IQNavigator and Workforcelogiq.',
+  'Maintained accurate records and supported financial control over transactions.']}
+];
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join('');
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<article class="job">
+  <div><div class="when">${j.d}</div>${j.now?'<span class="now"><span class="dot"></span>NOW</span>':''}</div>
+  <div><h3>${esc(j.t)}</h3><p class="co">${esc(j.co)}</p><ul>${li(j.top)}</ul>
+  <details><summary><span class="m">Show ${j.more.length} more</span><span class="l">Show less</span></summary><ul>${li(j.more)}</ul></details>
+  <div class="tags">${j.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></article>`).join('');
+
+const cards=[
+ ['Analytics','Data analytics & reporting','KPI definition & tracking','Financial performance analysis','A/B testing','Market & trend analysis'],
+ ['Finance','Revenue forecasting & budgeting','Account reconciliation & AR','Financial modelling','Multi-currency operations'],
+ ['BI & ERP','Tableau','SQL','Oracle','HighRadius','SAP','QuickBooks ERP','Dynamics 365','Alliant','Cargo Wise','RightsLogic','ServiceNow'],
+ ['Productivity & portals','MS Excel (VLOOKUP, Pivots, Macros)','MS Office','Fieldglass','Beeline','Coupa','IQNavigator','PeopleNet','Workforcelogiq'],
+ ['Ways of working','Cross-functional collaboration','Stakeholder management','Billing dispute resolution']
+];
+document.getElementById('cards').innerHTML=cards.map(([h,...c])=>`<div class="card"><h3><span class="dot"></span>${esc(h)}</h3><div class="chips">${c.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+// swinging, flippable ID badge
+const sw=document.getElementById('swing'),bd=document.getElementById('badge');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let ang=still?0:14,vel=0,drag=null,last=performance.now();
+const clamp=v=>Math.max(-50,Math.min(50,v));
+const pivot=()=>{const r=sw.getBoundingClientRect();return{x:r.left+r.width/2,y:r.top}};
+sw.addEventListener('pointerdown',e=>{
+  const p=pivot();drag={x:e.clientX,y:e.clientY,off:ang-Math.atan2(e.clientX-p.x,e.clientY-p.y)*180/Math.PI,moved:0,prev:ang,t:performance.now()};
+  sw.setPointerCapture(e.pointerId);
+});
+sw.addEventListener('pointermove',e=>{
+  if(!drag)return;
+  const p=pivot();drag.moved=Math.max(drag.moved,Math.hypot(e.clientX-drag.x,e.clientY-drag.y));
+  if(drag.moved<6)return;
+  const now=performance.now(),a=clamp(Math.atan2(e.clientX-p.x,e.clientY-p.y)*180/Math.PI+drag.off);
+  vel=(a-drag.prev)/Math.max(8,now-drag.t)*16;drag.prev=a;drag.t=now;ang=a;
+});
+let dragged=false;
+const end=()=>{if(!drag)return;dragged=drag.moved>=6;drag=null};
+sw.addEventListener('pointerup',end);sw.addEventListener('pointercancel',()=>{drag=null});
+sw.addEventListener('click',()=>{if(!dragged)bd.classList.toggle('flipped');dragged=false});
+sw.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();bd.classList.toggle('flipped')}
+  if(e.key==='ArrowLeft'){vel-=4}if(e.key==='ArrowRight'){vel+=4}});
+const tick=now=>{
+  const dt=Math.min(32,now-last)/16;last=now;
+  if(!drag){vel+=(-0.022*ang-0.045*vel)*dt*(still?4:1);ang=clamp(ang+vel*dt);if(still&&Math.abs(ang)<.05)ang=0}
+  sw.style.transform=`rotate(${(-ang).toFixed(2)}deg)`;
+  requestAnimationFrame(tick);
+};
+requestAnimationFrame(tick);
+
+const msg=document.getElementById('msg');
+document.getElementById('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('agrawalvaishali571@gmail.com');msg.textContent='Email address copied.';}
+  catch(e){msg.textContent='Copy is blocked here. The address is agrawalvaishali571@gmail.com';}
+});
+}
+</script>
+</body>
+</html>
